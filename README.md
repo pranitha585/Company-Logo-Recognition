@@ -21,7 +21,6 @@ Once a logo is recognized, the application displays the company name, industry, 
 - NumPy
 - Pillow
 - Scikit-learn
-- SQLite (if used in the final implementation)
 
 ## Companies Supported
 
