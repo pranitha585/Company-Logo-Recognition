@@ -1,0 +1,7 @@
+tensorflow
+numpy
+opencv-python
+Pillow
+customtkinter
+scikit-learn
+joblib

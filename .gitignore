@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+
+mobilenet_scaled_model copy.pkl
+captured_logo.jpg
